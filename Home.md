@@ -1,9 +1,18 @@
 
 
 # yolov7とMiDaSを用いた相対距離推定
+利用するにはyolov7とMIDaSの重み（weight）ファイルをweightsフォルダにダウンロードしておく必要があります。<br>
+
+重み（weight）ファイルのダウンロードには以下を参照してください。<br>
+　[yolov7](https://github.com/WongKinYiu/yolov7)<br>
+　[MIDaS](https://github.com/isl-org/MiDaS)<br>
+### 実行方法
+yolov7とMIDaSを用いた相対距離推定には detect.py を使用します。<br>
+detect.py を直接編集後に実行します。<br>
+※コマンドライン引数には対応していないことに注意してください。<br>
 
 ## 入力画像
-![input_photo``](https://tk-2025.oops.jp/git/yolov7_and_midas/resize/photo_2.jpg)
+![input_photo](https://tk-2025.oops.jp/git/yolov7_and_midas/resize/photo_2.jpg)
 ## 内部処理
 ![detect](https://tk-2025.oops.jp/git/yolov7_and_midas/resize/photo_2midas.jpg)
 ## 出力画像
