@@ -15,10 +15,12 @@
 　iou_thres = type = float　：　最大値 = 1.0<br>
 　conf_thres = type = float　：　最大値 = 1.0<br>
 　classes = 検出対象の設定　：　type = list　：　検出できるすべてを選択する場合は`classes = all`を設定<br>
-## 入力画像
+
+## 実行例１
+### 入力画像
 ![input_photo](https://tk-2025.oops.jp/git/yolov7_and_midas/resize/photo_2.jpg)
-## 内部処理
+### 内部処理
 ![detect](https://tk-2025.oops.jp/git/yolov7_and_midas/resize/photo_2midas.jpg)
-## 出力画像
+### 出力画像
 ![output_photo](https://tk-2025.oops.jp/git/yolov7_and_midas/resize/photo_22.jpg)
 
