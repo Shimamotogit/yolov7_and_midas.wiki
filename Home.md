@@ -14,8 +14,10 @@
 　save_path = 出力画像の保存先フォルダパス　：　type=str<br>
 　iou_thres = type = float　：　最大値 = 1.0<br>
 　conf_thres = type = float　：　最大値 = 1.0<br>
-　classes = 検出対象の設定　：　type = list　：　検出できるすべてを選択する場合は`classes = all`を設定<br>
+　classes = 相対距離検出対象の設定　：　type = list　：　検出できるすべてを対象とする場合は`classes = all`を設定<br>
 
+
+**開発途中のため随時更新していきます。**
 ## 実行例１
 ### 入力画像
 ![input_photo](https://tk-2025.oops.jp/git/yolov7_and_midas/resize/photo_2.jpg)
